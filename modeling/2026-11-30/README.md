@@ -1,0 +1,7 @@
+# Figure 6 and delithiation matched-pulse reproducibility, 2026-11-30
+
+Current Figure 6 and Figure S9 are reproduced by `reproduce.py` (NumPy, pandas, matplotlib). Retrieve the private `HEO_Figure6_revision_2026-11-30.zip` from PI-accessible files. It includes `data/pulse_metrics.csv`, `data/halfcycle_capacity.csv`, region summary data, matched-pair outputs, PNG/PDF/SVG artwork, and the exact script. These are derived from the verified Nov 27 workbooks, not a new raw extraction. Do not publish raw workbook or pulse-level data to this public repo. Run the script in the extracted package (expects adjacent data directory). The November 27 source package remains archived.
+
+The revised main Figure 6 uses whole-half-cycle nominal charges and matched cumulative nominal charge delithiation Δt63; SI S9 shows absolute delithiation t63. Figure 6 and all prior main artwork retained in Nov 30 language revision. The new S3 y label only was changed from "Direct relaxation-rate ratio" to "Relaxation-time ratio" using original embedded raster; all plot pixels outside the label strip identical. Exact t50/t90 source and endpoint still TBD. This is an artwork-label correction, not recalculation.
+
+The 214 post-first-pulse BM matched pairs all show positive Δt63 and negative ΔF300. Counts and means are given in the current SI and audit. Neither matching cumulative nominal charge nor consecutive measurement supports equal microscopic states or independent-cell statistics.
